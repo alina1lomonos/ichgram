@@ -1,0 +1,105 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--color-bg-overlay);
+  z-index: 999;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.searchSidePanel {
+  position: fixed;
+  top: 0;
+  left: 240px;
+  width: 390px;
+  height: 100vh;
+  background: white;
+  z-index: 1000;
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.15);
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.modal {
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  background: var(--color-bg-white);
+  max-width: 724px;
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.imageSection {
+  width: 600px;
+}
+
+.contentSection {
+  min-width: 424px;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.userInfo {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.postInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.postDescription {
+  max-width: 340px;
+}
+
+.image {
+  width: 100%;
+  object-fit: cover;
+}
+
+.caption {
+  padding: 0 16px 16px;
+}
+
+.commentForm {
+  display: flex;
+  justify-content: space-between;
+}
+
+.commentForm button {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}

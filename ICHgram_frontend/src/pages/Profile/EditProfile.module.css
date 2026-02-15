@@ -1,0 +1,130 @@
+.form {
+  min-width: 610px;
+  width: 100%;
+  margin: 48px auto;
+}
+
+.title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-black);
+  margin-bottom: 44px;
+}
+
+.profileHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #efefef;
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  margin-bottom: 30px;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.headerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.usernameDisplay {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-black);
+}
+
+.aboutDisplay {
+  max-width: 425px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-secondary);
+}
+
+.photoBtn {
+  background-color: var(--color-primary);
+  color: var(--color-bg-white);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+}
+
+input[type="file"] {
+  width: 0.1px;
+  background: none;
+  border: none;
+  padding: 0;
+  color: transparent;
+  outline: none;
+}
+input[type="file"]::-webkit-file-upload-button {
+  visibility: hidden;
+}
+
+.field label {
+  display: block;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-md);
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.textareaWrapper {
+  position: relative;
+}
+
+.counter {
+  position: absolute;
+  right: 16px;
+  bottom: 36px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}
+
+.limit {
+  color: var(--color-error);
+  font-weight: var(--font-weight-bold);
+}
+
+.saveBtn {
+  background: var(--color-primary);
+  color: white;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  padding: 7px 93px;
+  margin-top: 31px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+}
+
+.success {
+  margin-top: 12px;
+  color: #2ecc71;
+  font-size: 14px;
+  text-align: center;
+}

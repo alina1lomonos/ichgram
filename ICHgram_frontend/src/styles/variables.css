@@ -1,0 +1,62 @@
+:root {
+  /* COLORS */
+
+  /* Main */
+  --color-primary: #0095f6;
+  --color-primary-hover: #1877f2;
+
+  /* Backgrounds */
+  --color-bg-main: #fafafa;
+  --color-bg-white: #ffffff;
+  --color-bg-overlay: rgba(0, 0, 0, 0.65);
+  --color-bg-input: #efefef;
+
+  /* Text */
+  --color-text-primary: #000000;
+  --color-text-secondary: #737373;
+  --color-text-light: #8e8e8e;
+  --color-links: #00376b;
+
+  /* Borders */
+  --color-border: #dbdbdb;
+
+  /* Status */
+  --color-error: #ed4956;
+  --color-success: #2ecc71;
+
+  /* SPACING */
+
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 14px;
+  --space-lg: 22px;
+  --space-xl: 32px;
+
+  /* RADIUS */
+
+  --radius-sm: 3px;
+  --radius-md: 8px;
+  --radius-lg: 20px;
+  --radius-round: 50%;
+
+  /* TYPOGRAPHY */
+
+  --font-main: -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 36px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 600;
+  --font-weight-black: 700;
+
+  /* TRANSITIONS */
+
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+}

@@ -1,0 +1,96 @@
+.overlay {
+  background: var(--color-bg-overlay);
+}
+
+.searchSidePanel {
+  position: fixed;
+  top: 0;
+  left: 240px; /* Ширина вашего свернутого Sidebar */
+  width: 390px;
+  height: 100vh;
+  background: white;
+
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+  animation: slideIn 0.3s ease-out;
+  padding: 25px 0;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.title {
+  padding: 0 25px 20px;
+  font-size: 24px;
+  font-weight: var(--font-weight-bold);
+}
+
+.inputWrapper {
+  padding: 0 15px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 10px 15px;
+  background: #efefef;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.clearBtn {
+  background-color: var(--color-border);
+  color: var(--color-bg-white);
+  font-size: var(--font-size-xs);
+  border-radius: var(--radius-round);
+  position: absolute;
+  top: 12px;
+  right: 24px;
+}
+
+.userItem {
+  display: flex;
+  align-items: center;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.userItem:hover {
+  background: #fafafa;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  margin-right: 12px;
+  object-fit: cover;
+}
+
+.username {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.fullName {
+  color: #8e8e8e;
+  font-size: 14px;
+}
+
+.infoText {
+  margin-left: var(--space-lg);
+}

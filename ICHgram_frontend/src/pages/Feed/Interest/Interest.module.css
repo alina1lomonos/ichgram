@@ -1,0 +1,43 @@
+.exploreContainer {
+  padding: 20px;
+  max-width: 935px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 равные колонки */
+  grid-auto-rows: 290px; /* Фиксированная высота ряда для квадратов */
+  gap: 20px;
+}
+
+.item {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  background-color: #efefef;
+}
+
+/* Высокий прямоугольник */
+.big {
+  grid-row: span 2; /* Занимает 2 ряда в высоту */
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 0.3s ease;
+}
+
+.item:hover .image {
+  filter: brightness(0.8);
+}
+
+/* Адаптивность для мобилок */
+@media (max-width: 768px) {
+  .grid {
+    grid-auto-rows: 150px;
+    gap: 5px;
+  }
+}

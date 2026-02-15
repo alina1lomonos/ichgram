@@ -1,0 +1,33 @@
+.comment {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.commentAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.commentContent p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.username {
+  font-weight: 600;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.date {
+  font-size: 12px;
+  color: #8e8e8e;
+  margin-top: 4px;
+  display: block;
+}

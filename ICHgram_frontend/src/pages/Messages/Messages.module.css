@@ -1,0 +1,181 @@
+.container {
+  display: flex;
+  height: calc(100vh - 40px);
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  max-width: 1200px;
+  margin: 20px auto;
+  border-radius: 4px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 350px;
+  border-right: 1px solid #dbdbdb;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebarHeader {
+  padding: 20px;
+  border-bottom: 1px solid #dbdbdb;
+  text-align: center;
+}
+
+.chatList {
+  overflow-y: auto;
+}
+
+.chatItem {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chatItem:hover {
+  background: #fafafa;
+}
+.activeChat {
+  background: #efefef;
+}
+
+.chatItem img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.chatUsername {
+  font-weight: 500;
+  display: block;
+}
+.lastMsg {
+  color: #8e8e8e;
+  font-size: 13px;
+}
+
+/* Chat Window */
+.chatWindow {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.chatHeader {
+  height: 60px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #dbdbdb;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.chatHeader img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.messagesList {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Central profile info in chat */
+.userProfileInfo {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.userProfileInfo img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+.userProfileInfo button {
+  background: #efefef;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+/* Bubbles */
+.sent,
+.received {
+  display: flex;
+  margin-bottom: 8px;
+  max-width: 70%;
+}
+
+.sent {
+  align-self: flex-end;
+}
+.received {
+  align-self: flex-start;
+}
+
+.messageBubble {
+  padding: 8px 16px;
+  border-radius: 18px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.sent .messageBubble {
+  background: #3797f0;
+  color: white;
+}
+
+.received .messageBubble {
+  background: #efefef;
+  color: black;
+}
+
+/* Input Area */
+.inputWrapper {
+  padding: 20px;
+}
+
+.inputArea {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dbdbdb;
+  border-radius: 22px;
+  padding: 8px 16px;
+}
+
+.inputArea input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px;
+}
+
+.inputArea button {
+  background: none;
+  border: none;
+  color: #0095f6;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+}

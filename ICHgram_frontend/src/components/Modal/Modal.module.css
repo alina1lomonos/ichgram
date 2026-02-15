@@ -1,0 +1,17 @@
+/* Modal.module.css */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--color-bg-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-modal);
+}
+
+.modal {
+  background: var(--color-bg-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  min-width: 300px;
+}
